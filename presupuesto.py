@@ -9,68 +9,73 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
     nombre = str(nombre).upper() if nombre else ""
 
     # ==================================================
-    # BELLO
+    # ==================================================
+    # 🔴 REGLA ESPECIAL FRONTINO
+    # ==================================================
+    if cvs in ["SEGOVIA"]:
+        if rol == "LIDER":
+            return 0.50
+        else:
+            return 0.50
+
+    # ==================================================
+    # TERMINAL NORTE
     # ==================================================
 
-    if cvs == "BELLO":
+    if cvs == "TERMINAL NORTE":
 
         # Líder
         if rol == "LIDER":
-            return 1008 / 2850
+            return 454 / 2200
 
-        # Cristian
-        elif "CRISTIAN" in nombre:
-            return 1513 / 2850
+        # Luz
+        elif "LUZ" in nombre:
+            return 125 / 2200
 
         # Diana
         elif "DIANA" in nombre:
-            return 329 / 2850  
+            return 753 / 2200
+
+        # Maria
+        elif "MARIA" in nombre:
+            return 868 / 2200
 
     # ==================================================
-    # JUNIN
+    # CALDAS
     # ==================================================
 
-    if cvs == "JUNIN":
+    if cvs == "CALDAS":
 
         # Líder
         if rol == "LIDER":
-            return 1518 / 6800
+            return 724 / 3700
 
-        # Nasly Johanna
-        elif "NASLY" in nombre:
-            return 2153 / 6800
+        # Yolima
+        elif "YOLIMA" in nombre:
+            return 201 / 3700
 
-        # Jessica
-        elif "JESSICA" in nombre:
-            return 976 / 6800
+        # Johnson
+        elif "JOHNSON" in nombre:
+            return 1287 / 3700
 
-        # Sandra Milena
-        elif "SANDRA" in nombre:
-            return 2153 / 6800
-
+        # Darinela
+        elif "DARINELA" in nombre:
+            return 1287 / 3700
 
     # ==================================================
-    # ITAGUI
+    # GIRARDOTA
     # ==================================================
 
-    if cvs == "ITAGUI":
+    if cvs == "GIRARDOTA":
 
         # Líder
         if rol == "LIDER":
-            return 265 / 2500
+            return 383 / 2000
 
-        # Dailyn
-        elif "DAILYN" in nombre:
-            return 937.5 / 2500
+        #  Narelig
+        elif "NARELIG" in nombre:
+            return 1617 / 2000
 
-        # Sara
-        elif "SARA" in nombre:
-            return 360 / 2500
-
-        # Andrea
-        elif "ANDREA" in nombre:
-            return 937.5 / 2500
-    
     # ==================================================
     # DABEIBA
     # ==================================================
@@ -79,55 +84,11 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1034 / 1200
+            return 1075 / 1200
 
         # Yeilisa Fernanda
         elif "YEILISA" in nombre:
-            return 166 / 1200
-
-    # ==================================================
-    # EL BAGRE
-    # ==================================================
-
-    if cvs == "EL BAGRE":
-
-        # Líder
-        if rol == "LIDER":
-            return 821 / 3500
-
-        # Darly
-        elif "DARLY" in nombre:
-            return 1196 / 3500
-
-        # Jeider
-        elif "JEIDER" in nombre:
-            return 1196 / 3500
-
-        # Marvin
-        elif "MARVIN" in nombre:
-            return 287 / 3500   
-
-    # ==================================================
-    # COPACABANA
-    # ==================================================
-
-    if cvs == "COPACABANA":
-
-        # Lider
-        if rol == "LIDER":
-            return 231 / 3000
-
-        # Vanessa
-        elif "VANESSA" in nombre:
-            return 519 / 3000
-        
-        # Alexandra
-        elif "ALEXANDRA" in nombre:
-            return 1125 / 3000
-
-        # Bibiana
-        elif "BIBIANA" in nombre:
-            return 1125 / 3000
+            return 125 / 1200
 
     # ==================================================
     # FRONTINO
@@ -137,29 +98,98 @@ def calcular_distribucion(n_asesores, cvs, nombre=None, rol=None):
 
         # Líder
         if rol == "LIDER":
-            return 1477 / 2400
+            return 1211 / 2400
 
         # Yeilisa Fernanda
         elif "YEILISA" in nombre:
-            return 923 / 2400
+            return 1189 / 2400
 
     # ==================================================
-    # SEGOVIA
+    # LA ESTRELLA
     # ==================================================
 
-    if cvs == "SEGOVIA":
+    if cvs == "LA ESTRELLA":
 
         # Líder
         if rol == "LIDER":
-            return 592 / 2200
+            return 940 / 1200
 
-        # Sandra
-        elif "SANDRA" in nombre:
-            return 1397 / 2200
+        # Jhon
+        elif "JHON" in nombre:
+            return 104 / 1200
 
-        # Yuliana
-        elif "YULIANA" in nombre:
-            return 211 / 2200
+        # Yessica
+        elif "YESSICA" in nombre:
+            return 156 / 1200
+
+    # ==================================================
+    # ENVIGADO
+    # ==================================================
+
+    if cvs == "ENVIGADO":
+
+        # Líder
+        if rol == "LIDER":
+            return 944 / 3500
+
+        # Luz
+        elif "LUZ" in nombre:
+            return 1415 / 3500
+
+        # Yessica
+        elif "YESSICA" in nombre:
+            return 1141 / 3500 
+
+    # ==================================================
+    # ITAGUI
+    # ==================================================
+
+    if cvs == "ITAGUI":
+
+        # Líder
+        if rol == "LIDER":
+            return 805 / 2500
+
+        # Dailyn
+        elif "DAILYN" in nombre:
+            return 1206 / 2500
+
+        # Luisa
+        elif "LUISA" in nombre:
+            return 489 / 2500 
+
+    # ==================================================
+    # BARBOSA
+    # ==================================================
+
+    if cvs == "BARBOSA":
+
+        # Líder
+        if rol == "LIDER":
+            return 400 / 2400
+
+        # Sara
+        elif "SARA" in nombre:
+            return 560 / 2400
+
+        # Evelis
+        elif "EVELIS" in nombre:
+            return 1440 / 2400  
+
+    # ==================================================
+    # PRADO
+    # ==================================================
+
+    if cvs == "PRADO":
+
+        # Líder
+        if rol == "LIDER":
+            return 909 / 1100
+
+        # Daniel
+        elif "DANIEL" in nombre:
+            return 191 / 1100
+ 
 
     # ==================================================
     # 🔴 REGLAS NORMALES
